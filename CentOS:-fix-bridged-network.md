@@ -1,4 +1,7 @@
-1. su root
+1. Log as root:
+
+> su root
+
 2. First of all, let's stop Network Manager - we don't need that.
 
 `service NetworkManager stop`
