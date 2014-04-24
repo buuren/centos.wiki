@@ -4,18 +4,18 @@
 
 2. First of all, let's stop Network Manager - we don't need that.
 
-`service NetworkManager stop`
+> service NetworkManager stop
 
 3. Now disable Network Manager in config, so it doesn't start on boot:
 
-`chkconfig NetworkManager off`
+> chkconfig NetworkManager off
 
 4. Enable default network tool, so it will be automatically started on boot
 
-`chkconfig network on`
+> chkconfig network on
 
 5. Start default network tool
 
-`service network start`
+> service network start
 
 Done.
