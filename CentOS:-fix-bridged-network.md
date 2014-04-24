@@ -23,7 +23,9 @@
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`
 
 We need to have:
+
 NM_CONTROLLED=no
+
 ON_BOOT=yes
 
 Save and close the file
