@@ -18,4 +18,22 @@
 
 `service network start`
 
+6. Edit your eth0 config:
+
+`vi /etc/sysconfig/network-scripts/ifcfg-eth0`
+
+We need to have:
+NM_CONTROLLED=no
+ON_BOOT=yes
+
+Save and close the file
+
+7. Restart network:
+
+`service network restart`
+
+8. Verify your new IP:
+
+`ifconfig eth0`
+
 Done.
