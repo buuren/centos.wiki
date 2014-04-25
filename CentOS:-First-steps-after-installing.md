@@ -24,6 +24,33 @@ proxy_password=password
 
 > ...
 
+* Intall CNTLM proxy
+
+`yum list cntlm`
+
+`yum install cntlm`
+
+Gerenate and copy the hash keys:
+
+`cntlm -H -M http://your.proxy.server -c /etc/cntlm.conf`
+
+Edit cntlm config:
+
+`vi /etc/cntlm.conf`
+
+Remove any existing passwords and fix username, domain, Proxy, Auth. After that start cntlm:
+
+`cntlm -c /etc/cntlm.conf`
+
+If you get errors, check if cntlm is already running:
+
+`ps aux | grep cntlm`
+
+if yes ->` kill -9 PROCESSID`
+
+After cntlm is started, go back to your yum.conf and use http://127.0.0.1:3128 as proxy server (remove user/pass from yum.conf) 
+
+
 * Enable SSH
 
 `yum -y install openssh-server openssh-clients`
