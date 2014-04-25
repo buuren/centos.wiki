@@ -26,19 +26,31 @@ proxy_password=password
 
 * Intall CNTLM proxy
 
-`yum list cntlm`
-
 `yum install cntlm`
 
 Gerenate and copy the hash keys:
 
-`cntlm -H -M http://your.proxy.server -c /etc/cntlm.conf`
+`cntlm -v -H -c /etc/cntlm.conf`
 
 Edit cntlm config:
 
 `vi /etc/cntlm.conf`
 
-Remove any existing passwords and fix username, domain, Proxy, Auth. After that start cntlm:
+Should be:
+
+> Username        USERNAME
+
+> Domain          DOMAIN
+> Proxy           PROXY.SOMETHING.LOCAL:PORT
+> NoProxy         localhost, 127.0.*
+
+> PassLM          COPYFROMTERMINAL
+> PassNT          COPYFROMTERMINAL
+> PassNTLMv2      COPYFROMTERMINAL
+> Auth            NTLMv2 #or something else
+
+> Listen          PortGoeshere (usually 3128)
+
 
 `cntlm -c /etc/cntlm.conf`
 
