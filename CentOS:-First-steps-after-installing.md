@@ -41,12 +41,17 @@ Should be:
 > Username        USERNAME
 
 > Domain          DOMAIN
+
 > Proxy           PROXY.SOMETHING.LOCAL:PORT
+
 > NoProxy         localhost, 127.0.*
 
 > PassLM          COPYFROMTERMINAL
+
 > PassNT          COPYFROMTERMINAL
+
 > PassNTLMv2      COPYFROMTERMINAL
+
 > Auth            NTLMv2 #or something else
 
 > Listen          PortGoeshere (usually 3128)
