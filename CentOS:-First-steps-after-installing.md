@@ -102,4 +102,13 @@ vi /etc/ssh/sshd_config
 
 `service sshd restart`
 
-* 
+* =============== Fix proxy globally ===============
+
+`vi /etc/profile.d/proxy.sh`
+
+
+> export http_proxy=http://127.0.0.1:3128
+
+> export ftp_proxy=http://127.0.0.1:3128
+
+> export https_proxy=http://127.0.0.1:3128
