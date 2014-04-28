@@ -127,3 +127,14 @@ vi /etc/ssh/sshd_config
 > export ftp_proxy=http://127.0.0.1:3128
 
 > export https_proxy=http://127.0.0.1:3128
+
+
+* ============= Custom Bash Propmpt =================
+
+vi /etc/bashrc
+
+`OUTPUT=$(hostname -I)`
+
+`ipadd=`echo $OUTPUT``
+
+`export PS1='\[\033[0;36m\][\t]\[\033[0;36m\]\[\033[0;31m\]\[\033[0;36m\]\[\033[0;36m\][\[\033[0;32m\]\u\[\033[0;36m\]@\[\033[0;31m\]\h_$ipadd:\[\033[0;36m\]\w\[\033[0;36m\]]\n\[\033[0;32m\]\$ \[\033[0m\]'`
