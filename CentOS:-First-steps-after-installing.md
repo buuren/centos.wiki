@@ -1,4 +1,4 @@
-* Fix yum connection (temporary, to install CNTLM proxy server):
+* =============== Fix yum connection (temporary, to install CNTLM proxy server): ===============
 
 proxy=http://host.something:3128
 
@@ -6,7 +6,7 @@ proxy_username=DOMAIN\user
 
 proxy_password=password
 
-* Add more mirrors to yum:
+* =============== Add more mirrors to yum: ===============
 
 `wget http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm`
 
@@ -24,7 +24,7 @@ proxy_password=password
 
 > ...
 
-* Intall CNTLM proxy
+* =============== Intall CNTLM proxy ===============
 
 `yum install cntlm`
 
@@ -68,7 +68,7 @@ if yes ->` kill -9 PROCESSID`
 After cntlm is started, go back to your yum.conf and use http://127.0.0.1:3128 as proxy server (remove user/pass from yum.conf) 
 
 
-* Enable SSH
+* =============== Enable SSH ===============
 
 `yum -y install openssh-server openssh-clients`
 
