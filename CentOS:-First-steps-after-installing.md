@@ -24,6 +24,21 @@ proxy_password=password
 
 > ...
 
+Enable RPMForge (for CentOs 6 x86-64):
+
+`wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm`
+
+`rpm -Uvh rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm`
+
+`wget http://dag.wieers.com/rpm/packages/RPM-GPG-KEY.dag.txt`
+
+`rpm --import RPM-GPG-KEY.dag.txt`
+
+Installing:
+
+`yum --enablerepo=rpmforge install PACKAGENAME`
+
+
 * =============== Intall CNTLM proxy ===============
 
 `yum install cntlm`
