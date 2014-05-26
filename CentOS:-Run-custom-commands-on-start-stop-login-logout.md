@@ -8,6 +8,7 @@ If the start script is a LSB-compliant init script (that is, if it provides star
 
 `chkconfig sshd off`
 
+### run commands on boot
 
 `vi /etc/rc.d/rc.local`
 
