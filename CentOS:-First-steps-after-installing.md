@@ -117,7 +117,7 @@ vi /etc/ssh/sshd_config
 
 `service sshd restart`
 
-* =============== Fix proxy globally ===============
+###  Fix proxy globally
 
 `vi /etc/profile.d/proxy.sh`
 
