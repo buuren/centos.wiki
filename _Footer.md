@@ -1,1 +1,1 @@
-Footer
+Go top
