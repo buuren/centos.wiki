@@ -1,1 +1,1 @@
-Go top
+<a href="#Back_to_top">Back to top</a>
