@@ -1,4 +1,4 @@
-<a href="#Back_to_top"></a>
+<a href="#top"></a>
 
 ### Fix yum connection (temporary, to install CNTLM proxy server):
 
