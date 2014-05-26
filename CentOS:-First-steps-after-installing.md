@@ -2,11 +2,11 @@
 
 ### Fix yum connection (temporary, to install CNTLM proxy server):
 
-proxy=http://host.something:3128
+> proxy=http://host.something:3128
 
-proxy_username=DOMAIN\user
+> proxy_username=DOMAIN\user
 
-proxy_password=password
+> proxy_password=password
 
 ### Add more mirrors to yum:
 
@@ -28,13 +28,15 @@ proxy_password=password
 
 Enable RPMForge (for CentOs 6 x86-64):
 
-`wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm`
+```bash
+wget http://packages.sw.be/rpmforge-release/rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
 
-`rpm -Uvh rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm`
+rpm -Uvh rpmforge-release-0.5.2-2.el6.rf.x86_64.rpm
 
-`wget http://dag.wieers.com/rpm/packages/RPM-GPG-KEY.dag.txt`
+wget http://dag.wieers.com/rpm/packages/RPM-GPG-KEY.dag.txt
 
-`rpm --import RPM-GPG-KEY.dag.txt`
+rpm --import RPM-GPG-KEY.dag.txt
+```
 
 Installing:
 
