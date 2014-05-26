@@ -1,4 +1,4 @@
-## Fix yum connection (temporary, to install CNTLM proxy server):
+#####  Fix yum connection (temporary, to install CNTLM proxy server):
 
 proxy=http://host.something:3128
 
