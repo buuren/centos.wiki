@@ -1,3 +1,5 @@
+<a href="#top"></a>
+
 1. Log as root:
 
 `su root`
