@@ -25,3 +25,7 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 8. **iptables -P OUTPUT ACCEPT** and finally, we've set the default policy on the OUTPUT chain to ACCEPT as we want to allow all outgoing traffic (as we trust our users).
 
 9. **iptables -L -v** Finally, we can list (-L) the rules we've just added to check they've been loaded correctly. 
+
+## Allow HTTP traffic
+
+`sudo service iptables save`
