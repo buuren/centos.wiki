@@ -28,4 +28,5 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 ## Allow HTTP traffic
 
-`sudo service iptables save`
+`iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
+`service iptables save`
