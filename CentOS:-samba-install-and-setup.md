@@ -46,7 +46,8 @@
 
 `vi /etc/samba/smb.conf`
 
-> <p>[sambashare]
+<ol>
+> [sambashare]
 > comment = shared-directory
 > path = /home/sambashare
 > public = no
@@ -54,4 +55,5 @@
 > writable = yes
 > browseable = yes
 > create mask = 0755
-</p>
+</ol>
+
