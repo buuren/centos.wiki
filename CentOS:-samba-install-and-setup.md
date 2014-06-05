@@ -45,7 +45,7 @@
 * Edit samba conf  
 
 `vi /etc/samba/smb.conf`
-
+<p>
 > [sambashare]
 > comment = shared-directory
 > path = /home/sambashare
@@ -54,3 +54,4 @@
 > writable = yes
 > browseable = yes
 > create mask = 0755
+</p>
