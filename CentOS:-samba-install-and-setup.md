@@ -23,3 +23,11 @@
 * Grant everybody RWX access (note: this is not a security flaw, you can set proper permissions for the share in samba conf)
 
 `chmod -R 777 /home/sambashare`
+
+* SELinux configuration
+
+`chcon -R -t samba_share_t /home/sambashare/`
+
+`semanage fcontext -a -t samba_share_t /home/sambashare/`
+
+`setsebool -P samba_enable_home_dirs on`
