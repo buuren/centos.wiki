@@ -30,6 +30,10 @@
 
 `chmod -R 777 /home/sambashare`
 
+* Install semanage:
+
+`yum -y install policycoreutils-python`
+
 * SELinux configuration
 
 `chcon -R -t samba_share_t /home/sambashare/`
