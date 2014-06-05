@@ -47,7 +47,7 @@
 `vi /etc/samba/smb.conf`
 
 <ol>
-> [sambashare]
+<li> [sambashare] </li>
 > comment = shared-directory
 > path = /home/sambashare
 > public = no
