@@ -63,4 +63,64 @@
 >
 > create mask = 0755
 
+* Extra stuff (but not always necessary).
 
+> interfaces = lo eth0 eth1 192.168.56.0/24
+
+> hosts allow = 127. 192.168.56.
+
+> workgroup = MYGROUP
+
+* Make sure /etc/services contains:
+
+> netbios-ns 137/tcp # netbios name service
+> 
+> netbios-ns 137/udp # netbios name service
+> 
+> netbios-dgm 138/tcp # netbios datagram service
+> 
+> netbios-dgm 138/udp # netbios datagram service
+> 
+> netbios-ssn 139/udp # netbios session service
+> 
+> netbios-ssn 139/udp # netbios session service
+
+* IPTables configuration: Open TCP ports 137, 138, 139, 445 
+
+`vi /etc/sysconfig/iptables`
+
+> -A INPUT -s 192.168.56.0/24 -m state --state NEW -p tcp --dport 137 -j ACCEPT
+>
+> -A INPUT -s 192.168.56.0/24 -m state --state NEW -p tcp --dport 138 -j ACCEPT
+>
+> -A INPUT -s 192.168.56.0/24 -m state --state NEW -p tcp --dport 139 -j ACCEPT
+>
+>-A INPUT -s 192.168.56.0/24 -m state --state NEW -p tcp --dport 445 -j ACCEPT
+
+`/etc/init.d/iptables restart`
+
+`iptables -nL`
+
+* Restart SMB and NMB services
+
+`/etc/init.d/smb start`
+
+`/etc/init.d/nmb start`
+
+* Start both services on system startup:
+
+`chkconfig smb on`
+
+`chkconfig nmb on`
+
+* Connect from windows in run:
+
+`\\ip\`
+
+* Connect form Linux:
+
+`smbclient //ip-samba-server/sharedDirectory -U username`
+
+* Mount on linux:
+
+`mount -t cifs //samba-server-ipaddress/shared-directory-name -o username=USERNAME /mnt/`
