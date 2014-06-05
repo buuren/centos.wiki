@@ -15,3 +15,11 @@
 `useradd samba1 -G sambausers`
 
 `useradd samba2 -G sambausers`
+
+* Change owner of shared folder to samba users group:
+
+`chgrp -R sambausers /home/sambashare`
+
+* Grant everybody RWX access (note: this is not a security flaw, you can set proper permissions for the share in samba conf)
+
+`chmod -R 777 /home/sambashare`
