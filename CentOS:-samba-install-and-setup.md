@@ -1,6 +1,7 @@
-Install dependencies<\br>
+Install dependencies
 
 `yum install -y samba samba-commons samba-client cups-libs`
+
 
 Create directory to share
 
