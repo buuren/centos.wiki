@@ -42,18 +42,25 @@
 
 `cp -p /etc/samba/smb.conf /etc/samba/smb.conf.backup`
 
-* Edit samba conf  
+* Edit samba conf:
 
 `vi /etc/samba/smb.conf`
 
-<ol>
-<li> [sambashare] </li>
+
+> [sambashare] 
+>
 > comment = shared-directory
+>
 > path = /home/sambashare
+>
 > public = no
+>
 > valid users = @staff
+>
 > writable = yes
+>
 > browseable = yes
+>
 > create mask = 0755
-</ol>
+
 
