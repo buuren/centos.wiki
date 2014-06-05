@@ -1,4 +1,4 @@
-Install dependencies
+Install dependencies<\br>
 
 `yum install -y samba samba-commons samba-client cups-libs`
 
