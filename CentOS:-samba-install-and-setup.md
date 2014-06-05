@@ -26,8 +26,8 @@
 
 * SELinux configuration
 
-`chcon -R -t samba_share_t /home/sambashare/`
+`chcon -R -t samba_share_t /home/sambashare/
 
-`semanage fcontext -a -t samba_share_t /home/sambashare/`
+semanage fcontext -a -t samba_share_t /home/sambashare/
 
-`setsebool -P samba_enable_home_dirs on`
+setsebool -P samba_enable_home_dirs on`
