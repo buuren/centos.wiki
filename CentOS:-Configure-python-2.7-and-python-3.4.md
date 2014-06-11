@@ -1,3 +1,1 @@
-yum install openssl openssl-devel -y
-
-yum install zlib-devel
+yum install zlib-devel openssl openssl-devel -y
