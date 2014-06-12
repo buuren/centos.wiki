@@ -39,7 +39,14 @@ Should output:
 
 `wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py`
 
-``
+Install using **python2.7**
 
-``
+`python2.7 ez_setup.py`
 
+`python2.7 get-pip.py`
+
+Test with:
+
+`pip2.7 --version`
+
+`pip2.7 install beautifulsoup`
