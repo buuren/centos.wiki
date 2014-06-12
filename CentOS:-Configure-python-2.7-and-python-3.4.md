@@ -4,6 +4,8 @@
 
 `yum install zlib-devel openssl openssl-devel -y`
 
+`yum groupinstall -y 'development tools'`
+
 ### Python 2.7 installation
 
 `cd /tmp`
