@@ -18,14 +18,13 @@
 
 `make && make altinstall`
 
-
 Test using:
 
 `python2.7`
 
 Should output:
 
-> # python2.7
+> bash2.0#: python2.7
 Python 2.7.6 (default, Jun 11 2014, 16:58:57)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-4)] on linux2
 Type "help", "copyright", "credits" or "license" for more information.
