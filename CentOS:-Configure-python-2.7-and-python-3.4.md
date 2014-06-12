@@ -51,4 +51,6 @@ Test with:
 
 `pip2.7 --version`
 
-`pip2.7 install beautifulsoup`
+Install virtual environment:
+
+`pip2.7 install virtualenv`
