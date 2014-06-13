@@ -13,9 +13,8 @@
 
 ## Installation
 
-
-
-* It's advisable to create a separate Django user to run 
+* **To-do: run all this stuff as a separate, dedicated django user... **
 * `pip2.7 install uwsgi`
 * `pip2.7 install pysqlite`
 * `pip2.7 install django`
+`
