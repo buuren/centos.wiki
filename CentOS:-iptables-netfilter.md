@@ -30,4 +30,6 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 `iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
 
+`iptables -I INPUT 5 -i eth0 -p tcp --dport 80 -m state --state NEW,ESTABLISHED -j ACCEPT`
+
 `service iptables save`
