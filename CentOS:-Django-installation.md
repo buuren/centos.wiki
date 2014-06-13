@@ -5,8 +5,11 @@
 * `uname -a`
 > Linux centos.localdomain 2.6.32-431.17.1.el6.x86_64 #1 SMP Wed May 7 23:32:49 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux
 
+* `python2.7 --version`
+> Python 2.7.6
 
-* Python 2.7.X (tested on 2.7.6) with compatible pip and easy_install for this version
+* `pip2.7 --version`
+> pip 1.5.6 from /usr/local/lib/python2.7/site-packages (python 2.7)
 
 ### Installation
 * It's advisable to create a separate Django user to run 
