@@ -13,8 +13,10 @@
 
 ## Installation
 
-* **To-do: run all this stuff as a separate, dedicated django user... **
+* To-do: run all this stuff as a separate, dedicated django user... 
 * `pip2.7 install uwsgi`
 * `pip2.7 install pysqlite`
 * `pip2.7 install django`
-`
+* `mkdir $HOME/django_projects`
+* `django-admin.py startproject chea`
+* vi $HOME/django_projects/chea/nginx_conf
