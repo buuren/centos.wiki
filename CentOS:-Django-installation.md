@@ -1,4 +1,4 @@
-### Requirements
+## Requirements
 * `cat /etc/redhat-release`
 > CentOS release 6.5 (Final)
 
@@ -11,7 +11,10 @@
 * `pip2.7 --version`
 > pip 1.5.6 from /usr/local/lib/python2.7/site-packages (python 2.7)
 
-### Installation
+## Installation
+
+
+
 * It's advisable to create a separate Django user to run 
 * `pip2.7 install uwsgi`
 * `pip2.7 install pysqlite`
