@@ -20,3 +20,9 @@
 * `mkdir $HOME/django_projects`
 * `django-admin.py startproject chea`
 * vi $HOME/django_projects/chea/nginx_conf
+
+
+
+## UWSGI
+
+* Start: `uwsgi --socket :8001 --master --workers 2 --harakiri 30 --disable-logging --daemonize /tmp/daemonize.log --pidfile /tmp/pidfile.txt --vacuum --max-requests 100 --gid 500 --uid 500 --pythonpath /home/vladimir/chea --module chea.wsgi`
