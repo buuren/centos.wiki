@@ -128,3 +128,5 @@
 * Mount on linux:
 
 `mount -t cifs //samba-server-ipaddress/shared-directory-name -o username=USERNAME /mnt/`
+
+http://sharadchhetri.com/2013/02/17/how-to-install-and-configure-samba-server-in-centos-6/
