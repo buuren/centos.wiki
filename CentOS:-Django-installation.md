@@ -21,7 +21,10 @@
 * `django-admin.py startproject chea`
 * vi $HOME/django_projects/chea/nginx_conf
 
-
+## Fix missing sqlite headers:
+* `yum install libdbi-dbd-sqlite`
+* `yum install sqlite-devel`
+* `pip2.7 install pysqlite`
 
 ## UWSGI
 
