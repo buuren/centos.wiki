@@ -28,8 +28,16 @@
 
 ## UWSGI
 
-* Start: 
+* Start uWSGI server: 
 
 > uwsgi --socket :8001 --master --workers 2 --harakiri 30 --disable-logging --daemonize /tmp/daemonize.log --> > pidfile /tmp/pidfile.txt --vacuum --max-requests 100 --gid 500 --uid 500 **--pythonpath /django/chea** --> module chea.wsgi
+
+## Nginx configuration
+* `vi /etc/nginx/nginx.conf
+* Comment out `#include /etc/nginx/conf.d/*.conf;`
+* Add new line: `include /etc/nginx/sites-enabled/*.conf;`
+* `mkdir -p /etc/nginx/sites-enabled/`
+* Create symlink: `ln -s /django/chea/configs/nginx_django.conf /etc/nginx/sites-enabled/`
+* restart nginx: service nginx restart
 
 https://github.com/buuren/centos/blob/master/nginx_uwsgi.conf
