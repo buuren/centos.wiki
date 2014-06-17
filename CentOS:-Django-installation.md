@@ -30,6 +30,6 @@
 
 * Start: 
 
-> uwsgi --socket :8001 --master --workers 2 --harakiri 30 --disable-logging --daemonize /tmp/daemonize.log --> > pidfile /tmp/pidfile.txt --vacuum --max-requests 100 --gid 500 --uid 500 --pythonpath /home/vladimir/chea --> module chea.wsgi
+> uwsgi --socket :8001 --master --workers 2 --harakiri 30 --disable-logging --daemonize /tmp/daemonize.log --> > pidfile /tmp/pidfile.txt --vacuum --max-requests 100 --gid 500 --uid 500 **--pythonpath /django/chea** --> module chea.wsgi
 
 https://github.com/buuren/centos/blob/master/nginx_uwsgi.conf
