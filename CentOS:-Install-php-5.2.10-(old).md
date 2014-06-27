@@ -31,10 +31,10 @@ And then optional packages
 
 3. Fix dependency issues:
 
-> ` ln -s libcurl.so.4.1.1 libcurl.so.3`
-> ` ln -s libssl.so.1.0.1e libssl.so.6`
-> ` ln -s libcrypto.so.1.0.1e libcrypto.so.6`
-> ` ln -s liblber-2.4.so.2.5.6 liblber-2.4.so.2`
-> ` ln -s liblber-2.4.so.2.5.6 liblber-2.3.so.0`
-> ` ln -s libldap_r-2.4.so.2.5.6 libldap-2.3.so.0`
+* ` ln -s libcurl.so.4.1.1 libcurl.so.3`
+* ` ln -s libssl.so.1.0.1e libssl.so.6`
+* ` ln -s libcrypto.so.1.0.1e libcrypto.so.6`
+* ` ln -s liblber-2.4.so.2.5.6 liblber-2.4.so.2`
+* ` ln -s liblber-2.4.so.2.5.6 liblber-2.3.so.0`
+* ` ln -s libldap_r-2.4.so.2.5.6 libldap-2.3.so.0`
 
