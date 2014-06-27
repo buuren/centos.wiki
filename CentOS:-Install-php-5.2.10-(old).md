@@ -38,3 +38,14 @@ And then optional packages
 * ` ln -s liblber-2.4.so.2.5.6 liblber-2.3.so.0`
 * ` ln -s libldap_r-2.4.so.2.5.6 libldap-2.3.so.0`
 
+
+4. Installing OCI8 PHP extension:
+* Install SQL instantclient-basic, SDK, devel
+* `pear download pecl/oci8`
+* `tar xvzf oci8-YOUR_VERSION_HERE`
+* `cd oci8-YOUR_VERSION_HERE`
+* `./configure --with-oci8=shared,instantclient,/usr/lib/oracle/11.2/client64/lib/`
+* `make && make install`
+* `setsebool -P httpd_execmem 1`
+* `service httpd restart`
+
