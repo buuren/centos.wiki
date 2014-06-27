@@ -13,7 +13,7 @@ Solution:
 
 `rpm -ihv package.rpm`
 
-Most packages will fail on dependency checks - this is "OK" and expected. Record dependency problem and then install package with
+Most packages will fail on dependency checks - this is "OK" and expected. Record missing libraries and then install package with (you can fix missing stuff later):
 
 `rpm -ihv --nodeps package.rpm`
 
