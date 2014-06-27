@@ -6,8 +6,8 @@ Solution:
 
 1. Download required packages (http://www.iredmail.org/yum/rpms/5/):
 
-> php-cli-5.2.10-1.el5.centos.x86_64.rpm
-> php-5.2.10-1.el5.centos.x86_64.rpm
+> * php-cli-5.2.10-1.el5.centos.x86_64.rpm
+> * php-5.2.10-1.el5.centos.x86_64.rpm
 > php-common-5.2.10-1.el5.centos.x86_64.rpm
 > php-devel-5.2.10-1.el5.centos.x86_64.rpm
 > php-ldap-5.2.10-1.el5.centos.x86_64.rpm
