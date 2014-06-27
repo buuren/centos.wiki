@@ -11,6 +11,9 @@ Solution:
 > * php-5.2.10-1.el5.centos.x86_64.rpm
 > * php-common-5.2.10-1.el5.centos.x86_64.rpm
 > * php-devel-5.2.10-1.el5.centos.x86_64.rpm
+
+And then optional packages
+
 > * php-ldap-5.2.10-1.el5.centos.x86_64.rpm
 > * php-mbstring-5.2.10-1.el5.centos.x86_64.rpm
 > * php-pear-1.8.1-2.el5.centos.noarch.rpm
