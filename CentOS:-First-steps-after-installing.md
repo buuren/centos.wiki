@@ -1,5 +1,15 @@
 <a href="#top"></a>
 
+
+### Run in text mode:
+
+> Runlevel 0 and 6: halt and reboot the machine, respectively.
+> Runlevel 1: No services running, only root can login.
+> runlevel 2: Users can login but no networking.
+> Runlevel 3: Networking and text-mode.
+> Runlevel 4: unused.
+> Runlevel 5: GUI.
+
 ### Fix yum connection (temporary, to install CNTLM proxy server):
 
 > proxy=http://host.something:3128
