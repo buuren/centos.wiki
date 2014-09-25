@@ -51,7 +51,11 @@ Examples:
 
 * show nat table `iptables -t nat -L -n -v`
 
-### Change iptables
+### Managing iptables rules
+
+* Create a chain `iptables -N new_chain`
+* Edit a chain `iptables -E new_chain old_chain`
+* Delete a chain `iptables -X old_chain`
 
 `iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
 
