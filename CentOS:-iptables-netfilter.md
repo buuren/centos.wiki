@@ -6,8 +6,7 @@ FORWARD - All packets neither destined for nor originating from the host compute
 
 OUTPUT - All packets originating from the host computer.
 
-
-Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched).
+Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched). So, the structure is: **iptables -> Tables -> Chains -> Rules.** This is defined in the following diagram.
 
 1. **iptables -P INPUT ACCEPT** If connecting remotely we must first temporarily set the default policy on the INPUT chain to ACCEPT otherwise once we flush the current rules we will be locked out of our server.
 
@@ -29,7 +28,7 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 ## Some practical examples
 
-A list of common iptables administration tasks
+A list of common iptables administration tasks. 
 
 Before changing iptables rules, **make a backup**:
 
@@ -37,29 +36,35 @@ Before changing iptables rules, **make a backup**:
 
 ### Show current iptables setup 
 
-`-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
-
-`-v, --verbose. Verbose output` 
-
-`-n, --numeric. Numeric output`
+* `-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
+* `-v, --verbose. Verbose output` 
+* `-n, --numeric. Numeric output`
 
 Examples:
 
 * show entire configuration `iptables -L -v -n` 
-
 * show configuration for INPUT chain `iptables -L INPUT -v -n`  (or FORWARD/OUTPUT)
-
 * show nat table `iptables -t nat -L -n -v`
 
-### Managing iptables rules
+### Managing iptables
+
+You can manage either iptables rules or chains.
+
+Rules
+
+
+# iptables -A chain				// append rules to the bottom of the chain
+# iptables -I chain [rulenum]			// insert in chain as rulenum (default at the top or 1)
+# iptables -R chain rulenum			// replace rules with rules specified for the rulnum
+# iptables -D chain	rulenum			// delete rules matching rulenum (default 1)
+# iptables -D chain				// delete matching rules
+
+Chains
 
 * Create a chain `iptables -N new_chain`
 * Edit a chain `iptables -E new_chain old_chain`
 * Delete a chain `iptables -X old_chain`
 
-`iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
-
-`iptables -I INPUT 5 -i eth0 -p tcp --dport 80 -m state --state NEW,ESTABLISHED -j ACCEPT`
 
 `service iptables save`
 
@@ -71,14 +76,8 @@ Examples:
 
 **Using iptables file itself**
 
-
-
-
-
 *  
-
 *
-
 *
 
 Practical example:
