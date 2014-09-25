@@ -26,7 +26,7 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 9. **iptables -L -v** Finally, we can list (-L) the rules we've just added to check they've been loaded correctly. 
 
-## Allow HTTP traffic
+### Allow HTTP traffic
 
 `iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
 
@@ -34,6 +34,14 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 `service iptables save`
 
-## Show current setup (verbose list with numeric values)
+### Show current setup 
 
-`iptables -L -v -n` 
+`-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
+
+`-v, --verbose. Verbose output` 
+
+`-n, --numeric. Numeric output
+
+Examples:
+
+* show entire configuration `iptables -L -v -n` 
