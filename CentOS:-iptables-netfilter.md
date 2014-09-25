@@ -36,11 +36,11 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 ### Show current iptables setup 
 
-`-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
+`**-L, --list. **List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
 
-`-v, --verbose. Verbose output` 
+`**-v, --verbose.** Verbose output` 
 
-`-n, --numeric. Numeric output`
+`**-n, --numeric. **Numeric output`
 
 Examples:
 
