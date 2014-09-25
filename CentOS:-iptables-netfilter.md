@@ -53,11 +53,11 @@ You can manage either iptables rules or chains.
 Rules
 
 
-# iptables -A chain				// append rules to the bottom of the chain
-# iptables -I chain [rulenum]			// insert in chain as rulenum (default at the top or 1)
-# iptables -R chain rulenum			// replace rules with rules specified for the rulnum
-# iptables -D chain	rulenum			// delete rules matching rulenum (default 1)
-# iptables -D chain				// delete matching rules
+* Append rules to the bottom of the chain `iptables -A chain`
+* Insert in chain as rulenum (default at the top or 1) `iptables -I chain [rulenum]` 
+* Replace rules with rules specified for the rulnum `iptables -R chain rulenum`
+* Delete rules matching rulenum (default 1) `iptables -D chain rulenum`
+* Delete matching rules `iptables -D chain`
 
 Chains
 
