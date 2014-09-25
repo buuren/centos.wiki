@@ -36,10 +36,10 @@ Before changing iptables rules, **make a backup**:
 
 ### Show current iptables setup 
 
-* `-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
-* `-v, --verbose. Verbose output` 
-* `-n, --numeric. Numeric output`
-* `--line-numbers Shows line numbers in the chains`
+* `-L, --list`List all rules in the selected chain.  If no chain is selected, all chains are  listed.
+* `-v, --verbose` Verbose output
+* `-n, --numeric` Numeric output`
+* `--line-numbers` Shows line numbers in the chains`
 
 Examples:
 
