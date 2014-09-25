@@ -1,10 +1,10 @@
 **iptables **is a command line utility for configuring Linux kernel firewall implemented within the Netfilter project.
 
-_INPUT _- All packets destined for the host computer. 
+INPUT- All packets destined for the host computer. 
 
-_FORWARD _- All packets neither destined for nor originating from the host computer, but passing through (routed by) the host computer. This chain is used if you are using your computer as a router. 
+FORWARD- All packets neither destined for nor originating from the host computer, but passing through (routed by) the host computer. This chain is used if you are using your computer as a router. 
 
-_OUTPUT _- All packets originating from the host computer.
+_OUTPUT_ - All packets originating from the host computer.
 
 Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched). So, the structure is: **iptables -> Tables -> Chains -> Rules.** This is defined in the following diagram.
  
