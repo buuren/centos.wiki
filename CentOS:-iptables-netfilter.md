@@ -34,7 +34,7 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 `service iptables save`
 
-### Show current setup 
+### Show current iptables setup 
 
 `-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
 
@@ -47,3 +47,26 @@ Examples:
 * show entire configuration `iptables -L -v -n` 
 
 * show configuration for INPUT chain `iptables -L INPUT -v -n`  (or FORWARD/OUTPUT)
+
+* show nat table `iptables -t nat -L -n -v`
+
+### Manage iptable rules
+
+2 ways to manage the rules:
+
+
+#### Using iptables file
+
+Before changing iptables rules, **make a backup**:
+
+* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
+
+
+
+*  
+
+*
+
+*
+
+Practical example:
