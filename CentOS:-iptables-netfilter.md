@@ -39,7 +39,7 @@ Before changing iptables rules, **make a backup**:
 * `-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
 * `-v, --verbose. Verbose output` 
 * `-n, --numeric. Numeric output`
-* `--line-numbers Shows line numbers`
+* `--line-numbers Shows line numbers in the chains`
 
 Examples:
 
