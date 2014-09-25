@@ -1,8 +1,8 @@
 **iptables **is a command line utility for configuring Linux kernel firewall implemented within the Netfilter project.
 
-INPUT- All packets destined for the host computer. 
+_INPUT_ - All packets destined for the host computer. 
 
-FORWARD- All packets neither destined for nor originating from the host computer, but passing through (routed by) the host computer. This chain is used if you are using your computer as a router. 
+_FORWARD_ - All packets neither destined for nor originating from the host computer, but passing through (routed by) the host computer. This chain is used if you are using your computer as a router. 
 
 _OUTPUT_ - All packets originating from the host computer.
 
