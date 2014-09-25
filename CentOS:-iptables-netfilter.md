@@ -6,9 +6,6 @@ FORWARD - All packets neither destined for nor originating from the host compute
 
 OUTPUT - All packets originating from the host computer.
 
-Before changing iptables rules, **make a backup**:
-
-* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
 
 Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched).
 
@@ -30,16 +27,13 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 9. **iptables -L -v** Finally, we can list (-L) the rules we've just added to check they've been loaded correctly. 
 
+## Some practical examples
 
+A list of common iptables administration tasks
 
+Before changing iptables rules, **make a backup**:
 
-### Allow HTTP traffic
-
-`iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
-
-`iptables -I INPUT 5 -i eth0 -p tcp --dport 80 -m state --state NEW,ESTABLISHED -j ACCEPT`
-
-`service iptables save`
+* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
 
 ### Show current iptables setup 
 
@@ -56,6 +50,16 @@ Examples:
 * show configuration for INPUT chain `iptables -L INPUT -v -n`  (or FORWARD/OUTPUT)
 
 * show nat table `iptables -t nat -L -n -v`
+
+### Change iptables
+
+`iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
+
+`iptables -I INPUT 5 -i eth0 -p tcp --dport 80 -m state --state NEW,ESTABLISHED -j ACCEPT`
+
+`service iptables save`
+
+
 
 ### Manage iptable rules
 
