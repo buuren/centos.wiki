@@ -6,6 +6,10 @@ FORWARD - All packets neither destined for nor originating from the host compute
 
 OUTPUT - All packets originating from the host computer.
 
+## Before changing iptables rules, **make a backup**:
+
+## * `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
+
 Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched).
 
 1. **iptables -P INPUT ACCEPT** If connecting remotely we must first temporarily set the default policy on the INPUT chain to ACCEPT otherwise once we flush the current rules we will be locked out of our server.
@@ -26,6 +30,9 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 9. **iptables -L -v** Finally, we can list (-L) the rules we've just added to check they've been loaded correctly. 
 
+
+
+
 ### Allow HTTP traffic
 
 `iptables -I INPUT -p tcp --dport 80 -j ACCEPT`
@@ -36,11 +43,11 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 ### Show current iptables setup 
 
-`**-L, --list. **List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
+`-L, --list. List all rules in the selected chain.  If no chain is selected, all chains are  listed.`
 
-`**-v, --verbose.** Verbose output` 
+`-v, --verbose. Verbose output` 
 
-`**-n, --numeric. **Numeric output`
+`-n, --numeric. Numeric output`
 
 Examples:
 
@@ -54,12 +61,9 @@ Examples:
 
 2 ways to manage the rules:
 
+**Using iptables file itself**
 
-#### Using iptables file
 
-Before changing iptables rules, **make a backup**:
-
-* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
 
 
 
