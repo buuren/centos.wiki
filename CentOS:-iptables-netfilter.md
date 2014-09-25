@@ -40,8 +40,10 @@ Rules are added in a list to each chain. **A packet is checked against each rule
 
 `-v, --verbose. Verbose output` 
 
-`-n, --numeric. Numeric output
+`-n, --numeric. Numeric output`
 
 Examples:
 
 * show entire configuration `iptables -L -v -n` 
+
+* show configuration for INPUT chain `iptables -L INPUT -v -n`  (or FORWARD/OUTPUT)
