@@ -1,4 +1,4 @@
-**iptables **is a command line utility for configuring Linux kernel firewall implemented within the Netfilter project.
+**iptables** is a command line utility for configuring Linux kernel firewall implemented within the Netfilter project.
 
 _INPUT_ - All packets destined for the host computer. 
 
