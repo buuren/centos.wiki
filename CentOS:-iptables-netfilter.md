@@ -6,9 +6,9 @@ FORWARD - All packets neither destined for nor originating from the host compute
 
 OUTPUT - All packets originating from the host computer.
 
-## Before changing iptables rules, **make a backup**:
+Before changing iptables rules, **make a backup**:
 
-## * `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
+* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
 
 Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched).
 
