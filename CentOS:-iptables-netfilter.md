@@ -111,4 +111,6 @@ Chains
 *
 *
 
-Practical example:
+### More stuff:
+
+https://github.com/buuren/centos/blob/master/iptables_commands.sh
