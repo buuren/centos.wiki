@@ -1,13 +1,61 @@
 **iptables** is a command line utility for configuring Linux kernel firewall implemented within the Netfilter project.
 
-_INPUT_ - All packets destined for the host computer. 
-
-_FORWARD_ - All packets neither destined for nor originating from the host computer, but passing through (routed by) the host computer. This chain is used if you are using your computer as a router. 
-
-_OUTPUT_ - All packets originating from the host computer.
-
-Rules are added in a list to each chain. **A packet is checked against each rule in turn, starting at the top,** and if it matches that rule, then an action is taken such as accepting (ACCEPT) or dropping (DROP) the packet. DEFAULT POLICY (if none of rules matched). So, the structure is: **iptables -> Tables -> Chains -> Rules.** This is defined in the following diagram.
+On a high-level iptables might contain multiple tables. Tables might contain multiple chains. Chains can be built-in or user-defined. Chains might contain multiple rules. Rules are defined for the packets. So, the structure is: **iptables -> Tables -> Chains -> Rules.** 
  
+http://static.thegeekstuff.com/wp-content/uploads/2011/01/iptables-table-chain-rule-structure.png
+
+## iptables TABLES and CHAINS
+
+IPTables has the following 4 built-in tables.
+
+### Filter Table
+
+Filter is default table for iptables. So, if you don’t define you own table, you’ll be using filter table. Iptables’s filter table has the following built-in chains.
+
+* **INPUT** chain – Incoming to firewall. For packets coming to the local server.
+* **OUTPUT **chain – Outgoing from firewall. For packets generated locally and going out of the local server.
+* **FORWARD **chain – Packet for another NIC on the local server. For packets routed through the local server.
+
+### NAT table
+
+Iptable’s NAT table has the following built-in chains.
+
+* **PREROUTING **chain – Alters packets before routing. i.e Packet translation happens immediately after the packet comes to the system (and before routing). This helps to translate the destination ip address of the packets to something that matches the routing on the local server. This is used for DNAT (destination NAT).
+* **POSTROUTING **chain – Alters packets after routing. i.e Packet translation happens when the packets are leaving the system. This helps to translate the source ip address of the packets to something that might match the routing on the desintation server. This is used for SNAT (source NAT).
+* **OUTPUT **chain – NAT for locally generated packets on the firewall.
+
+### Mangle table
+
+Iptables’s Mangle table is for specialized packet alteration. This alters QOS bits in the TCP header. Mangle table has the following built-in chains.
+
+* **PREROUTING **chain
+* **OUTPUT **chain
+* **FORWARD **chain
+* **INPUT **chain
+* **POSTROUTING **chain 
+
+### Raw table
+
+Iptable’s Raw table is for configuration excemptions. Raw table has the following built-in chains.
+
+* **PREROUTING **chain
+* **OUTPUT **chain
+
+### iptables RULES
+
+Some things to remember:
+
+* Rules contain a criteria and a target.
+* If the criteria is matched, it goes to the rules specified in the target (or) executes the special values mentioned in the target.
+* If the criteria is not matached, it moves on to the next rule.
+
+Following are the possible special values that you can specify in the target.
+
+* ACCEPT – Firewall will accept the packet.
+* DROP – Firewall will drop the packet.
+* QUEUE – Firewall will pass the packet to the userspace.
+* RETURN – Firewall will stop executing the next set of rules in the current chain for this packet. The control will be returned to the calling chain.
+
 ## Some practical examples
 
 A list of common iptables administration tasks. 
