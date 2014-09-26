@@ -29,17 +29,17 @@ Iptable’s NAT table has the following built-in chains.
 Iptables’s Mangle table is for specialized packet alteration. This alters QOS bits in the TCP header. Mangle table has the following built-in chains.
 
 * **PREROUTING **chain
-* **OUTPUT **chain
-* **FORWARD **chain
-* **INPUT **chain
-* **POSTROUTING **chain 
+* **OUTPUT** chain
+* **FORWARD** chain
+* **INPUT** chain
+* **POSTROUTING** chain 
 
 ### Raw table
 
 Iptable’s Raw table is for configuration excemptions. Raw table has the following built-in chains.
 
-* **PREROUTING **chain
-* **OUTPUT **chain
+* **PREROUTING** chain
+* **OUTPUT** chain
 
 ### iptables RULES
 
