@@ -1,7 +1,9 @@
-### List current repos
+### Working with repos
 
-yum repolist
-
+* All repos `yum -v repolist`
+* All enabled/disabled repos `yum -v repolist enabled/disabled`
+* Show all packages available for specific repo `yum --disablerepo="*" --enablerepo="webtatic-el5" list available`
+* Delete repository:
 
 ### Add more mirrors to yum:
 
