@@ -1,9 +1,9 @@
 ### Working with repos
 
-* All repos `yum -v repolist`
-* All enabled/disabled repos `yum -v repolist enabled/disabled`
+* Show all repos `yum -v repolist`
+* Show all enabled/disabled repos `yum -v repolist enabled/disabled`
 * Show all packages available for specific repo `yum --disablerepo="*" --enablerepo="webtatic-el5" list available`
-* Delete repository:
+* Delete repository: find exact repo name with `rpm -qa | grep repo`, then `yum remove webtatic5-release-5.1-3` ad after that `yum clean all`. Verify repo is gone with `yum repolist`
 
 ### Add more mirrors to yum:
 
