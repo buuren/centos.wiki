@@ -114,3 +114,11 @@ Chains
 ### More stuff:
 
 https://github.com/buuren/centos/blob/master/iptables_commands.sh
+
+
+## Hands-on examples
+
+### Allow HTTP traffic
+
+` iptables --line -vnL`
+
