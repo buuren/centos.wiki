@@ -49,3 +49,4 @@ And then optional packages
 * `setsebool -P httpd_execmem 1`
 * `service httpd restart`
 
+http://pecl.php.net/package/oci8
