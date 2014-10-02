@@ -29,5 +29,10 @@
 * CentOS/RHEL 5, 32 Bit (i386): `rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-5.rpm`
 * CentOS/RHEL 5, 64 Bit (x86_64): `rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-5.rpm`
 
-### Add more mirrors to yum:
+### Update system:
 
+Update via certain repo:
+
+1) Find all enabled repos
+
+2) `yum update --disablerepo="*" --enablerepo="updates"`
