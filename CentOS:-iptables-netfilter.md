@@ -122,3 +122,10 @@ https://github.com/buuren/centos/blob/master/iptables_commands.sh
 
 ` iptables --line -vnL`
 
+### Allow SSH from certain locations
+
+* Find existing chain for ssh: `iptables --line -vnL | grep :22` -> Simple output:
+
+> 4        7   388 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0           state NEW tcp dpt:22
+
+* iptables -R INPUT 1 -p tcp -s 192.168.0.0/24 --dport 80 -j ACCEPT
