@@ -111,17 +111,18 @@ Save and restart to apply the changes:
 * `iptables -A INPUT -p tcp -s $YOUR_IP -d $SERVER_IP --sport 513:65535 --dport 22 -m state --state NEW,ESTABLISHED -j ACCEPT`
 * `iptables -A OUTPUT -p tcp -s $SERVER_IP -d $YOUR_IP --sport 22 --dport 513:65535 -m state --state ESTABLISHED -j ACCEPT`
 
-3) drop all incoming packets with tcp-flag NONE
+4) drop all incoming packets with tcp-flag NONE
 
 `iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP`
 
-4) anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
+5) anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
 
 `iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP`
 
+6) Make sure nothing comes or goes out of this box
 
-
-4) Secured SSH traffic:
+* `iptables -A INPUT -j DROP`
+* `iptables -A OUTPUT -j DROP`
 
  
 
