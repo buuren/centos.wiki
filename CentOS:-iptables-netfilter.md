@@ -56,6 +56,23 @@ Following are the possible special values that you can specify in the target.
 * QUEUE – Firewall will pass the packet to the userspace.
 * RETURN – Firewall will stop executing the next set of rules in the current chain for this packet. The control will be returned to the calling chain.
 
+### Managing iptables
+
+You can manage either iptables rules or chains.
+
+Rules
+
+* Append rules to the bottom of the selected chain `iptables -A INPUT/OUTPUT/FORWARD ...`
+* Insert in selected chain as rulenum (default at the top or 1) `iptables -I INPUT/OUTPUT/FORWARD 1/2/3/4/5/etc ...` 
+* Replace rules with rules specified for the rulnum `iptables -R INPUT/OUTPUT/FORWARD 1/2/3/4/5/etc ...`
+* Delete rules matching # of rule (default 1) `iptables -D INPUT/OUTPUT/FORWARD 1/2/3/4/5/etc ...` or delete specific rule `iptables -D INPUT/OUTPUT/FORWARD --dport 80 -j DROP`
+
+Chains
+
+* Create a chain `iptables -N new_chain`
+* Edit a chain `iptables -E new_chain old_chain`
+* Delete a chain `iptables -X old_chain`
+
 ## Some practical examples
 
 Before changing iptables rules, **make a backup**:
@@ -97,25 +114,6 @@ Examples:
 * show entire configuration `iptables -L -v -n` or `iptables -vnL --line`
 * show configuration for INPUT chain `iptables -L INPUT -vn --line` (or FORWARD/OUTPUT)
 * show nat table `iptables -t nat -vnL --line`
-
-### Managing iptables
-
-You can manage either iptables rules or chains.
-
-Rules
-
-
-* Append rules to the bottom of the chain `iptables -A chain`
-* Insert in chain as rulenum (default at the top or 1) `iptables -I chain [rulenum]` 
-* Replace rules with rules specified for the rulnum `iptables -R chain rulenum`
-* Delete rules matching rulenum (default 1) `iptables -D chain rulenum`
-* Delete matching rules `iptables -D chain`
-
-Chains
-
-* Create a chain `iptables -N new_chain`
-* Edit a chain `iptables -E new_chain old_chain`
-* Delete a chain `iptables -X old_chain`
 
 ### More stuff:
 
