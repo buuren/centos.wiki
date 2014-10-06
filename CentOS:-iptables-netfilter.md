@@ -58,16 +58,21 @@ Following are the possible special values that you can specify in the target.
 
 ## Some practical examples
 
-### Erase all current rules (blank list, everything is blocked)
-
-* `iptables -F`
-
-
-A list of common iptables administration tasks. 
-
 Before changing iptables rules, **make a backup**:
 
 * `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
+
+To restore saved configuration:
+
+* `iptables-restore -c < iptables_DATE.txt`
+
+### Erase all current rules (blank list, everything is allowed)
+
+* `iptables -F`
+
+A list of common iptables administration tasks. 
+
+
 
 ### Show current iptables setup 
 
