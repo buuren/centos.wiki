@@ -70,9 +70,9 @@ To restore saved configuration:
 
 `iptables -F`
 
-Restart to apply the changes:
+Save and restart to apply the changes:
 
-`service iptables restart`
+* `service iptables save` -> `service iptables restart`
 
 ### Show current iptables setup 
 
