@@ -95,13 +95,18 @@ Save and restart to apply the changes:
 
 ### Basic configuration:
 
-First rule: drop all incoming packets with tcp-flag NONE
+1) drop all incoming packets with tcp-flag NONE
 
 `iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP`
 
-Second rule: anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
+2) anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
 
 `iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP`
+
+3) Allow traffic in localhost interface
+
+iptables -A INPUT -i lo -j ACCEPT
+
 
 ### Show current iptables setup 
 
