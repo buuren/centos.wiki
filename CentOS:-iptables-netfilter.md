@@ -72,6 +72,7 @@ Chains
 * Create a chain `iptables -N new_chain`
 * Edit a chain `iptables -E new_chain old_chain`
 * Delete a chain `iptables -X old_chain`
+* Default policy for a chain `iptables -P INPUT DROP`
 
 ## Some practical examples
 
