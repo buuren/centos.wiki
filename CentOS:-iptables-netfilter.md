@@ -99,7 +99,7 @@ First rule: drop all incoming packets with tcp-flag NONE
 
 `iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP`
 
-Second rule: syn-flood attack (new connections without any FLAGS (SYN, ACK, SYN-ACK)
+Second rule: anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
 
 `iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP`
 
