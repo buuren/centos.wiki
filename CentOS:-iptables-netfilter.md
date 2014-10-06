@@ -74,6 +74,17 @@ Save and restart to apply the changes:
 
 * `service iptables save` -> `service iptables restart`
 
+
+### Basic configuration:
+
+First rule: drop all incoming packets with tcp-flag NONE
+
+`iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP`
+
+Second rule: syn-flood attack (new connections without any FLAGS (SYN, ACK, SYN-ACK)
+
+`iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP`
+
 ### Show current iptables setup 
 
 * `-L, --list`List all rules in the selected chain.  If no chain is selected, all chains are  listed.
