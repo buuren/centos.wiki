@@ -58,6 +58,11 @@ Following are the possible special values that you can specify in the target.
 
 ## Some practical examples
 
+### Erase all current rules (blank list, everything is blocked)
+
+* `iptables -F`
+
+
 A list of common iptables administration tasks. 
 
 Before changing iptables rules, **make a backup**:
