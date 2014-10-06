@@ -89,10 +89,6 @@ To restore saved configuration:
 * `iptables -F`
 * `iptables -X`
 
-Save and restart to apply the changes:
-
-* `service iptables save` -> `service iptables restart`
-
 ### Basic configuration:
 
 1) Setting default filter policy (If a packet doesn't match any of the rules in a relevant chain, it will match the default policy and will be handled accordingly)
@@ -124,7 +120,11 @@ Save and restart to apply the changes:
 * `iptables -A INPUT -j DROP`
 * `iptables -A OUTPUT -j DROP`
 
- 
+Script: https://github.com/buuren/centos/blob/master/iptables_script.sh
+
+7) Apply changes and restart:
+
+`service iptables save` -> `service iptables restart`
 
 ### Show current iptables setup 
 
