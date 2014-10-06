@@ -70,6 +70,10 @@ To restore saved configuration:
 
 `iptables -F`
 
+Restart to apply the changes:
+
+`service iptables restart`
+
 ### Show current iptables setup 
 
 * `-L, --list`List all rules in the selected chain.  If no chain is selected, all chains are  listed.
