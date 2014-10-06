@@ -60,19 +60,15 @@ Following are the possible special values that you can specify in the target.
 
 Before changing iptables rules, **make a backup**:
 
-* `iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
+`iptables-save > $HOME/iptables_$(date +"%m_%d_%y-%H-%M-%N").txt`
 
 To restore saved configuration:
 
-* `iptables-restore -c < iptables_DATE.txt`
+`iptables-restore -c < iptables_DATE.txt`
 
 ### Erase all current rules (blank list, everything is allowed)
 
-* `iptables -F`
-
-A list of common iptables administration tasks. 
-
-
+`iptables -F`
 
 ### Show current iptables setup 
 
@@ -83,9 +79,9 @@ A list of common iptables administration tasks.
 
 Examples:
 
-* show entire configuration `iptables -L -v -n` 
-* show configuration for INPUT chain `iptables -L INPUT -v -n`  (or FORWARD/OUTPUT)
-* show nat table `iptables -t nat -L -n -v`
+* show entire configuration `iptables -L -v -n` or `iptables -vnL --line`
+* show configuration for INPUT chain `iptables -L INPUT -vn --line` (or FORWARD/OUTPUT)
+* show nat table `iptables -t nat -vnL --line`
 
 ### Managing iptables
 
@@ -106,36 +102,6 @@ Chains
 * Edit a chain `iptables -E new_chain old_chain`
 * Delete a chain `iptables -X old_chain`
 
-
-`service iptables save`
-
-
-
-### Manage iptable rules
-
-2 ways to manage the rules:
-
-**Using iptables file itself**
-
-*  
-*
-*
-
 ### More stuff:
 
 https://github.com/buuren/centos/blob/master/iptables_commands.sh
-
-
-## Hands-on examples
-
-### Allow HTTP traffic
-
-` iptables --line -vnL`
-
-### Allow SSH from certain locations
-
-* Find existing chain for ssh: `iptables --line -vnL | grep :22` -> Simple output:
-
-> 4        7   388 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0           state NEW tcp dpt:22
-
-* iptables -R INPUT 1 -p tcp -s 192.168.0.0/24 --dport 80 -j ACCEPT
