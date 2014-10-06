@@ -106,7 +106,11 @@ Save and restart to apply the changes:
 3) Allow traffic in localhost interface
 
 iptables -A INPUT -i lo -j ACCEPT
+iptables -A OUTPUT -o lo -j ACCEPT
 
+4) Secured SSH traffic:
+
+ 
 
 ### Show current iptables setup 
 
