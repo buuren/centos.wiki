@@ -86,27 +86,40 @@ To restore saved configuration:
 
 ### Erase all current rules (blank list, everything is allowed)
 
-`iptables -F`
+* `iptables -F`
+* `iptables -X`
 
 Save and restart to apply the changes:
 
 * `service iptables save` -> `service iptables restart`
 
-
 ### Basic configuration:
 
-1) drop all incoming packets with tcp-flag NONE
+1) Setting default filter policy (If a packet doesn't match any of the rules in a relevant chain, it will match the default policy and will be handled accordingly)
+
+* `iptables -P INPUT DROP`
+* `iptables -P OUTPUT DROP`
+* `iptables -P FORWARD DROP`
+
+2) Allow traffic in localhost interface
+
+* `iptables -A INPUT -i lo -j ACCEPT`
+* `iptables -A OUTPUT -o lo -j ACCEPT`
+
+3) Strict SSH: allow incoming SSH traffic only from specific IP: 
+
+* `iptables -A INPUT -p tcp -s $YOUR_IP -d $SERVER_IP --sport 513:65535 --dport 22 -m state --state NEW,ESTABLISHED -j ACCEPT`
+* `iptables -A OUTPUT -p tcp -s $SERVER_IP -d $YOUR_IP --sport 22 --dport 513:65535 -m state --state ESTABLISHED -j ACCEPT`
+
+3) drop all incoming packets with tcp-flag NONE
 
 `iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP`
 
-2) anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
+4) anti-syn-flood attack (block new connections without any FLAGS (SYN, ACK, SYN-ACK)
 
 `iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP`
 
-3) Allow traffic in localhost interface
 
-iptables -A INPUT -i lo -j ACCEPT
-iptables -A OUTPUT -o lo -j ACCEPT
 
 4) Secured SSH traffic:
 
