@@ -74,6 +74,8 @@ Chains
 * Delete a chain `iptables -X old_chain`
 * Default policy for a chain `iptables -P INPUT DROP`
 
+***
+
 ## Some practical examples
 
 Before changing iptables rules, **make a backup**:
