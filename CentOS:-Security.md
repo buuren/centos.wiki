@@ -7,6 +7,7 @@
 5. Use SELinux / iptables as much as possible
 6. All logs should be exported to separate filesystem. 
 7. Never log in as root (use sudo commands defined /etc/sudoers file also can be edited with the "visudo")
+8. Keep system up to date (software, bios)
 
 ### Physical level: Hardening BIOS
 
@@ -24,12 +25,23 @@
 ### Advanced File System Partitioning
 
 1) File system separation: Use LVMs
+2) Directories which should have it's own partition/logical volume:
+
+* /tmp
+* /var (apply restrictive mount options)
+* /var/log 
+* /var/log/audit
+* /home
+
+Encrypt Partitions
 
 ### SSHD
 
 todo
 
-http://tldp.org/HOWTO/LVM-HOWTO/intro.html
+### Updating Software
+
+
 
 ### Sources:
 
