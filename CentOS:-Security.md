@@ -37,7 +37,7 @@ Test: mount | grep "on /tmp" Should return a line of /tmp has it's own partition
 
 Encrypt Partitions
 
-
+https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/4/html/Cluster_Logical_Volume_Manager/LVM_examples.html
 
 ### SSHD
 
