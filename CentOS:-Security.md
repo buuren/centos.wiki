@@ -1,5 +1,3 @@
-https://www.nsa.gov/ia/_files/os/redhat/NSA_RHEL_5_GUIDE_v4.2.pdf
-
 
 ## Disable CD/DVD, External Devices, Floppy Drive boot. 
 
@@ -9,3 +7,5 @@ https://www.nsa.gov/ia/_files/os/redhat/NSA_RHEL_5_GUIDE_v4.2.pdf
 
 ## Advanced File System Partitioning
 
+* https://www.nsa.gov/ia/_files/os/redhat/NSA_RHEL_5_GUIDE_v4.2.pdf
+* https://www.nsa.gov/ia/_files/factsheets/rhel5-pamphlet-i731.pdf
