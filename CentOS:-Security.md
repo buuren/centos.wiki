@@ -16,6 +16,7 @@
 
 ### Advanced File System Partitioning
 
+http://tldp.org/HOWTO/LVM-HOWTO/intro.html
 
 ### Sources:
 
