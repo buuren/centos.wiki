@@ -6,7 +6,7 @@
 4. One network service per filesystem
 5. Use SELinux / iptables as much as possible
 6. All logs should be exported to separate filesystem. 
-7. Never log in as root (use sudo)
+7. Never log in as root (use sudo commands defined /etc/sudoers file also can be edited with the "visudo")
 
 ### Physical level: Hardening BIOS
 
@@ -23,7 +23,11 @@
 
 ### Advanced File System Partitioning
 
-1) File system separation: Use 
+1) File system separation: Use LVMs
+
+### SSHD
+
+todo
 
 http://tldp.org/HOWTO/LVM-HOWTO/intro.html
 
