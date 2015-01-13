@@ -12,7 +12,11 @@
 
 ### GRUB password protection
 
+`/sbin/grub-md5-crypt`
 
+`vi /etc/grub.conf`
+
+> password --md5 _passwordhash_
 
 ### Advanced File System Partitioning
 
