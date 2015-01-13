@@ -24,6 +24,8 @@
 
 ### Advanced File System Partitioning
 
+![](https://wiki.itcollege.ee/images/a/ad/Lvm%271.jpg)
+
 1) File system separation: Use LVMs
 2) Directories which should have it's own partition/logical volume:
 
@@ -32,6 +34,7 @@
 * /var/log 
 * /var/log/audit
 * /home
+
 
 Test: mount | grep "on /tmp" Should return a line of /tmp has it's own partition of volume
 
