@@ -1,8 +1,11 @@
 
-### Disable CD/DVD, External Devices, Floppy Drive boot. 
+### Physical level: Hardening BIOS
 
+* Disable CD/DVD, External Devices, Floppy Drive boot. 
+* Enable BIOS password to prevent unauthorized BIOS changes.
 
-### Setup BIOS and GRUB passwords
+### GRUB password protection
+
 
 
 ### Advanced File System Partitioning
