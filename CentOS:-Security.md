@@ -26,8 +26,8 @@
 
 ![LVM structure](https://wiki.itcollege.ee/images/a/ad/Lvm%271.jpg)
 
-1) File system separation: Use LVMs
-2) Directories which should have it's own partition/logical volume:
+1. File system separation: Use LVMs
+2. Directories which should have it's own partition/logical volume:
 
 * /tmp
 * /var (apply restrictive mount options)
