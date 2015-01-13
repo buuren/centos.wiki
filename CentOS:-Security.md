@@ -33,7 +33,11 @@
 * /var/log/audit
 * /home
 
+Test: mount | grep "on /tmp" Should return a line of /tmp has it's own partition of volume
+
 Encrypt Partitions
+
+
 
 ### SSHD
 
