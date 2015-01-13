@@ -4,6 +4,9 @@
 2. Minimize software
 3. Minimize privileges
 4. One network service per filesystem
+5. Use SELinux / iptables as much as possible
+6. All logs should be exported to separate filesystem. 
+7. Never log in as root (use sudo)
 
 ### Physical level: Hardening BIOS
 
@@ -19,6 +22,8 @@
 > password --md5 _passwordhash_
 
 ### Advanced File System Partitioning
+
+1) File system separation: Use 
 
 http://tldp.org/HOWTO/LVM-HOWTO/intro.html
 
