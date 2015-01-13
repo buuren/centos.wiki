@@ -1,3 +1,9 @@
+### General information
+
+1. Encrypt traffic in network
+2. Minimize software
+3. Minimize privileges
+4. One network service per filesystem
 
 ### Physical level: Hardening BIOS
 
