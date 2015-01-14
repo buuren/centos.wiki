@@ -31,10 +31,10 @@
 
 
 
-| Partition      | filesystem type | fstab options                         | Description |
-| ---------------|:---------------:|:---------------------:|------------ |
-| /boot          |  |defaults,nosuid,noexec,nodev 1 2      | a |
-| /tmp           |  | defaults,nosuid,noexec,nodev 1 2      | a |
+| Partition      | FS type | fstab options         | Description |
+| ---------------|:-------:|:---------------------:|------------ |
+| /boot          | ext2    | defaults,nosuid,noexec,nodev 1 2 | a |
+| /tmp           | tmpfs   | defaults,nosuid,noexec,nodev 1 2 | a |
 | /var           |  |defaults,nosuid 1 2                   | a |
 | /var/log       |   |defaults,nosuid,noexec,nodev 1 2      | a |
 | /var/log/audit |   |defaults,nosuid,noexec,nodev 1 2      | a |
