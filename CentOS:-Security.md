@@ -31,21 +31,21 @@
 
 
 
-| Partition      | fstab options                         | Description |
-| ---------------|:-------------------------------------:|------------ |
-| /boot          | defaults,nosuid,noexec,nodev 1 2      | a |
-| /tmp           | defaults,nosuid,noexec,nodev 1 2      | a |
-| /var           | defaults,nosuid 1 2                   | a |
-| /var/log       | defaults,nosuid,noexec,nodev 1 2      | a |
-| /var/log/audit | defaults,nosuid,noexec,nodev 1 2      | a |
-| /var/tmp       | defaults,bind,nosuid,noexec,nodev 1 2 | a |
-| /var/www       | defaults,nosuid,nodev 1 2             | a |
-| /home          | defaults,nosuid,nodev 1 2             | a |
-| /sys           | defaults 0 0                          | a |
-| /proc          | defaults 0 0                          | a |
-| /              | defaults 1 1                          | a |
-| /root          | 
-
+| Partition      | filesystem type | fstab options                         | Description |
+| ---------------|:---------------:|:---------------------:|------------ |
+| /boot          |  |defaults,nosuid,noexec,nodev 1 2      | a |
+| /tmp           |  | defaults,nosuid,noexec,nodev 1 2      | a |
+| /var           |  |defaults,nosuid 1 2                   | a |
+| /var/log       |   |defaults,nosuid,noexec,nodev 1 2      | a |
+| /var/log/audit |   |defaults,nosuid,noexec,nodev 1 2      | a |
+| /var/tmp       |   |defaults,bind,nosuid,noexec,nodev 1 2 | a |
+| /var/www       |   |defaults,nosuid,nodev 1 2             | a |
+| /home          |   |defaults,nosuid,nodev,with quotas 1 2 | a |
+| /sys           |   |defaults 0 0                          | a |
+| /proc          |   |defaults 0 0                          | a |
+| /              |   |defaults 1 1                          | a |
+| /root          |   |  asd |
+| /usr           |    |defaults,nodev | asd|
 
 * /boot defaults,nosuid,noexec,nodev  1 2
 * /tmp
