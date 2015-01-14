@@ -29,12 +29,17 @@
 1. File system separation: Use LVMs
 2. Directories which should have it's own partition/logical volume:
 
+* /boot defaults,nosuid,noexec,nodev  1 2
 * /tmp
 * /var (apply restrictive mount options)
 * /var/log 
 * /var/log/audit
+* /var/tmp
+* /var/www
 * /home
-
+* /sys
+* /proc
+* /root
 
 Test: mount | grep "on /tmp" Should return a line of /tmp has it's own partition of volume
 
@@ -54,7 +59,6 @@ Useful commands:
 todo
 
 ### Updating Software
-
 
 
 ### Sources:
