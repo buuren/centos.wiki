@@ -29,6 +29,14 @@
 1. File system separation: Use LVMs
 2. Directories which should have it's own partition/logical volume:
 
+| Partition   | Service State|
+| ------------|:------------:|
+|       0     | OK           |
+|       1     | WARNING      |
+|       2     | CRITICAL     | 
+|       3     | UNKNOWN      |
+
+
 * /boot defaults,nosuid,noexec,nodev  1 2
 * /tmp
 * /var (apply restrictive mount options)
