@@ -29,12 +29,22 @@
 1. File system separation: Use LVMs
 2. Directories which should have it's own partition/logical volume:
 
-| Partition   | fstab options |
-| ------------|:-------------:|
-| /boot       | OK            |
-| /tmp        | WARNING       |
-| /var        | CRITICAL      | 
-|       3     | UNKNOWN       |
+
+
+| Partition      | fstab options                         | Description |
+| ---------------|:-------------------------------------:|------------ |
+| /boot          | defaults,nosuid,noexec,nodev 1 2      | a |
+| /tmp           | defaults,nosuid,noexec,nodev 1 2      | a |
+| /var           | defaults,nosuid 1 2                   | a |
+| /var/log       | defaults,nosuid,noexec,nodev 1 2      | a |
+| /var/log/audit | defaults,nosuid,noexec,nodev 1 2      | a |
+| /var/tmp       | defaults,bind,nosuid,noexec,nodev 1 2 | a |
+| /var/www       | defaults,nosuid,nodev 1 2             | a |
+| /home          | defaults,nosuid,nodev 1 2             | a |
+| /sys           | defaults 0 0                          | a |
+| /proc          | defaults 0 0                          | a |
+| /              | defaults 1 1                          | a |
+| /root          | 
 
 
 * /boot defaults,nosuid,noexec,nodev  1 2
