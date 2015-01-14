@@ -3,7 +3,7 @@
 1. Encrypt traffic in network
 2. Minimize software
 3. Minimize privileges
-4. One network service per filesystem
+4. One network service per partition/filesystem
 5. Use SELinux / iptables as much as possible
 6. All logs should be exported to separate filesystem. 
 7. Never log in as root (use sudo commands defined /etc/sudoers file also can be edited with the "visudo")
@@ -24,12 +24,16 @@
 
 ### Advanced File System Partitioning
 
+The idea is to minimize privileges via mount option. 
+
+General tips:
+
+1. File system separation: Use LVMs or partitions as much as possible.
+2. Noexec on everything possible
+3. Nodev everywhere except **/**and **chroot** partitions
+4. Nosuid everywhere except **/**
+
 ![LVM structure](https://wiki.itcollege.ee/images/a/ad/Lvm%271.jpg)
-
-1. File system separation: Use LVMs
-2. Directories which should have it's own partition/logical volume:
-
-
 
 | Partition      | FS type | fstab options         | Description |
 | ---------------|:-------:|:---------------------:|------------ |
