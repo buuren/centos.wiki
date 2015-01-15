@@ -36,7 +36,7 @@ General tips:
 ![LVM structure](https://wiki.itcollege.ee/images/a/ad/Lvm%271.jpg)
 
 | Partition      | FS type    | fstab options                                   | Description      |
-|----------------|:------- --:|:-----------------------------------------------:|------------------|
+|----------------|:----------:|:-----------------------------------------------:|------------------|
 | /boot          | ext2       |defaults,nosuid,noexec,nodev 1 2                 | a                |
 
 
