@@ -38,7 +38,7 @@ General tips:
 | Partition      | FS type    | fstab options                                   | Description      |
 | ---------------|:------- --:|:-----------------------------------------------:|------------------|
 | /boot          | ext2       |defaults,nosuid,noexec,nodev 1 2                 | a                |
-| /tmp           | tmpfs/ext3 |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0 | a      		   |
+| /tmp           | tmpfs,ext3 |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0 | a      	   |
 | /var           |            |defaults,nosuid 1 2                              | a                |
 | /var/log       |            |defaults,nosuid,noexec,nodev 1 2                 | a                |
 | /var/log/audit |            |defaults,nosuid,noexec,nodev 1 2      			| a                |
