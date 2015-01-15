@@ -41,15 +41,7 @@ General tips:
 | /tmp           | tmpfs,ext3 |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0 | a      	   |
 | /var           |            |defaults,nosuid 1 2                              | a                |
 | /var/log       |            |defaults,nosuid,noexec,nodev 1 2                 | a                |
-| /var/log/audit |            |defaults,nosuid,noexec,nodev 1 2      			| a                |
-| /var/tmp       |            |defaults,bind,nosuid,noexec,nodev 1 2 			| a                |
-| /var/www       |            |defaults,nosuid,nodev 1 2             			| a                |
-| /home          |            |defaults,nosuid,nodev,with quotas 1 2 			| a                |
-| /sys           |            |defaults 0 0                          			| a                |
-| /proc          |            |defaults 0 0                          			| a                |
-| /              |            |defaults 1 1                          			| a                |
-| /root          |            |   asd                                			| a                |
-| /usr           |            |defaults,nodev                        			| asd              |
+
 
 
 
