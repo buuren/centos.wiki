@@ -51,6 +51,7 @@ General tips:
 | /root          |            |   asd                                			| a                |
 | /usr           |            |defaults,nodev                        			| asd              |
 
+
 * /boot defaults,nosuid,noexec,nodev  1 2
 * /tmp
 * /var (apply restrictive mount options)
