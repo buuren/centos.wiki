@@ -36,9 +36,9 @@ General tips:
 ![LVM structure](https://wiki.itcollege.ee/images/a/ad/Lvm%271.jpg)
 
 | Partition      | FS type    | fstab options                                   | Description      |
-| ---------------|:------- --:|:-----------------------------------------------:|----------------- |
+| ---------------|:------- --:|:-----------------------------------------------:|------------------|
 | /boot          | ext2       |defaults,nosuid,noexec,nodev 1 2                 | a                |
-| /tmp           | tmpfs/ext3 |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0 |       		   |
+| /tmp           | tmpfs/ext3 |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0 | a      		   |
 | /var           |            |defaults,nosuid 1 2                              | a                |
 | /var/log       |            |defaults,nosuid,noexec,nodev 1 2                 | a                |
 | /var/log/audit |            |defaults,nosuid,noexec,nodev 1 2      			| a                |
@@ -50,6 +50,8 @@ General tips:
 | /              |            |defaults 1 1                          			| a                |
 | /root          |            |   asd                                			| a                |
 | /usr           |            |defaults,nodev                        			| asd              |
+
+
 
 
 * /boot defaults,nosuid,noexec,nodev  1 2
