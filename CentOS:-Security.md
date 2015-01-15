@@ -37,8 +37,9 @@ General tips:
 
 | Partition      | FS type | fstab options         | Description |
 | ---------------|:-------:|:---------------------:|------------ |
-| /boot          | ext2    | defaults,nosuid,noexec,nodev 1 2 | a |
-| /tmp           | tmpfs   | defaults,nosuid,noexec,nodev 1 2 | a |
+| /boot          | ext2    |defaults,nosuid,noexec,nodev 1 2 | a |
+| /tmp           | tmpfs/ext3   |defaults,noatime,nodev,nosuid,noexec,size=2G 0 0
+defaults,nodev,nosuid,noexec,size=2G | If you have a good amount of RAM (16gb+, use tmpfs with size 2GB, else it's better to use second option, for example ext3  |
 | /var           |  |defaults,nosuid 1 2                   | a |
 | /var/log       |   |defaults,nosuid,noexec,nodev 1 2      | a |
 | /var/log/audit |   |defaults,nosuid,noexec,nodev 1 2      | a |
