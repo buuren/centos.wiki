@@ -24,3 +24,9 @@ Create mount point:
 
 Mount logical volume to directory
 * `mount /dev/NameOfVolumeGroup/NameOfLogicalVolume /NameOfLogicalVolumeData`
+
+Increase size of logical volume
+* `lvextend -L +500M /dev/NameOfVolumeGroup/NameOfLogicalVolume`
+
+Resize file system:
+* `resize2fs /dev/NameOfVolumeGroup/NameOfLogicalVolume`
