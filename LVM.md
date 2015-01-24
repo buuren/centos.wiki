@@ -8,13 +8,14 @@ Basic concept: create physical volumes, group volume group of physical volumes, 
 
 
 Create volume groups for each hard drive device:
-
 * `pvcreate /dev/sda1 /dev/sdb1`
 
 Combine physical volumes into 1 single volume group
-
 * `vgcreate NameOfVolumeGroup /dev/sda1 /dev/sdb1`
 
 Create logical volumes (file systems)
-
 * `lvcreate -n NameOfLogicalVolume  -L 1G NameOfVolumeGroup `
+
+Create file system:
+
+mkfs
