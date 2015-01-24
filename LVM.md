@@ -30,3 +30,18 @@ Increase size of logical volume
 
 Resize file system:
 * `resize2fs /dev/NameOfVolumeGroup/NameOfLogicalVolume`
+
+Migrate all local data to a new hard drive device
+
+Create a new physical volume for the new hard drive device
+* `pvcreate /dev/sde`
+
+Extend existing volume group by adding new physical volume
+* `vgextend NameOfVolumeGroup /dev/sde`
+
+Move data:
+*`pvmove /dev/sda1 /dev/sde`
+*`pvmove /dev/sdb1 /dev/sde`
+
+Remove unused physical volumes from volume group
+* `vgreduce NameOfVolumeGroup /dev/sda1 /dev/sdb1`
