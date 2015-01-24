@@ -14,8 +14,13 @@ Combine physical volumes into 1 single volume group
 * `vgcreate NameOfVolumeGroup /dev/sda1 /dev/sdb1`
 
 Create logical volumes (file systems)
-* `lvcreate -n NameOfLogicalVolume  -L 1G NameOfVolumeGroup `
+* `lvcreate -n NameOfLogicalVolume  -L 1G NameOfVolumeGroup`
 
 Create file system:
+* `mkfs.ext4 /dev/NameOfVolumeGroup/NameOfLogicalVolume`
 
-mkfs
+Create mount point:
+* `mkdir /NameOfLogicalVolumeData`
+
+Mount logical volume to directory
+* `mount /dev/NameOfVolumeGroup/NameOfLogicalVolume /NameOfLogicalVolumeData`
