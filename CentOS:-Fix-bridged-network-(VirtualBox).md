@@ -41,3 +41,24 @@ Save and close the file
 `ifconfig eth0`
 
 Done.
+
+
+Configure NAT:
+
+Copy current eth0 interface configuration:
+
+cp -p /etc/sysconfig/network-scripts/ifcfg-eth0 /etc/sysconfig/network-scripts/ifcfg-eth1
+
+ifcfg-eth1:
+
+`DEVICE=eth1`
+`TYPE=Ethernet`
+`ONBOOT=yes`
+`NM_CONTROLLED=no`
+`BOOTPROTO=static`
+`IPADDR=192.168.56.10`
+`NETMASK=255.255.255.0`
+`NETWORK=192.168.65.0`
+`BROADCAST=192.168.56.255`
+
+
