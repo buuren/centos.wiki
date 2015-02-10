@@ -61,4 +61,4 @@ ifcfg-eth1:
 `NETWORK=192.168.65.0`
 `BROADCAST=192.168.56.255`
 
-
+service network restart
