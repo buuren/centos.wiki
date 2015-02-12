@@ -1,3 +1,6 @@
+https://www.centos.org/docs/5/pdf/Cluster_Logical_Volume_Manager.pdf
+
+
 * Layer 0: Storage Device
 * Layer 1: Physical Volume
 * Layer 2: Volume group
