@@ -52,3 +52,11 @@ Remove unused physical volumes from volume group
 New logical volume after system installation:
 
 * Analyze your current filesystem information, commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
+
+* `vgdisplay | grep "Free  PE"` will display if you have any free physical extends left. If the result is 0 / 0 - you have to shrink existing logical volume to add some same to volume group and then create a new logical volume.
+
+* If the result is 0 / 0, first find the volume which you can reduce. On a running system, you cant reduce the size of root (/) root partition. In this example. I will use /tmp partition to shrink.
+
+> LV Path /dev/vg_centos6/LogVol02, 4.00 GiB
+
+* First unmount the partition. You can't unmount the partition if any process is reading any file on that partition, so check who reads on tmp: `lsof | grep /tmp`. Check you can kill those process(es) without destroying the system.
