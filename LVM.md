@@ -48,3 +48,7 @@ Move data:
 
 Remove unused physical volumes from volume group
 * `vgreduce NameOfVolumeGroup /dev/sda1 /dev/sdb1`
+
+New logical volume after system installation:
+
+* Analyze your current filesystem information, commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
