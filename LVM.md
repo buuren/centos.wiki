@@ -48,16 +48,26 @@ Move data:
 Remove unused physical volumes from volume group
 * `vgreduce NameOfVolumeGroup /dev/sda1 /dev/sdb1`
 
-## Real tasks
+## Real tasks after system installation
 
-### New logical volume after system installation
+This are 
 
-* Analyze your current filesystem information, commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
 
-* `vgdisplay | grep "Free  PE"` will display if you have any free physical extends left. If the result is 0 / 0 - you have to shrink existing logical volume to add some same to volume group and then create a new logical volume.
+### New logical volume (shrink existing volume)
 
-* If the result is 0 / 0, first find the volume which you can reduce. On a running system, you cant reduce the size of root (/) root partition. In this example. I will use /tmp partition to shrink.
+* Analyze your current filesystem information, useful commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
+
+* `vgdisplay | grep "Free  PE"` will display if you have any free physical extends left. If the result is 0 / 0 - you have to shrink existing logical volume to add some same to volume group and then create a new logical volume. 0 PE (Physical Extend) equals to 4.00 MiB (default value)
+
+* If the result is 0 / 0, first find the volume which you can reduce. On a running system, you cant reduce the size of root (/) root partition. In this example. I will use /tmp partition to shrink. If you already have some free space to use, move here, else continue reading:
 
 > LV Path /dev/vg_centos6/LogVol02, 4.00 GiB
 
-* First unmount the partition. You can't unmount the partition if any process is reading any file on that partition, so check who reads on tmp: `lsof | grep /tmp`. Check you can kill those process(es) without destroying the system.
+* First unmount the partition. You can't unmount the partition if any process is reading any file on that partition, so check who reads on tmp: `lsof | grep /tmp`. Check you can kill those process(es) without destroying the system. Note: (root '/') cannot be unmounted unless you boot from CD/USB and resize offline.
+
+`lsof |grep /tmp`
+
+> bash       2654      root  cwd       DIR      253,4     4096          2 /tmp
+> lsof      31888      root  cwd       DIR      253,4     4096          2 /tmp
+> grep      31889      root  cwd       DIR      253,4     4096          2 /tmp
+> lsof      31890      root  cwd       DIR      253,4     4096          2 /tmp
