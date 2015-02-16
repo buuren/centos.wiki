@@ -65,7 +65,7 @@ This are
 
 * First unmount the partition. You can't unmount the partition if any process is reading any file on that partition, so check who reads on tmp: `lsof | grep /tmp`. Check you can kill those process(es) without destroying the system. Note: (root '/') cannot be unmounted unless you boot from CD/USB and resize offline.
 
-`lsof |grep /tmp`
+`lsof /tmp`
 
 > bash       2654      root  cwd       DIR      253,4     4096          2 /tmp
 >
@@ -74,3 +74,5 @@ This are
 > grep      31889      root  cwd       DIR      253,4     4096          2 /tmp
 >
 > lsof      31890      root  cwd       DIR      253,4     4096          2 /tmp
+
+* Nothing is really holding the /tmp partition, so it can be unmounted
