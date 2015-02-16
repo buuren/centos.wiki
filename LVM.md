@@ -1,7 +1,5 @@
 ## Basics
 
-***
-
 https://www.centos.org/docs/5/pdf/Cluster_Logical_Volume_Manager.pdf
 
 
