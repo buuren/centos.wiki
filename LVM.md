@@ -68,6 +68,9 @@ This are
 `lsof |grep /tmp`
 
 > bash       2654      root  cwd       DIR      253,4     4096          2 /tmp
+>
 > lsof      31888      root  cwd       DIR      253,4     4096          2 /tmp
+>
 > grep      31889      root  cwd       DIR      253,4     4096          2 /tmp
+>
 > lsof      31890      root  cwd       DIR      253,4     4096          2 /tmp
