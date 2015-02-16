@@ -2,15 +2,12 @@
 
 https://www.centos.org/docs/5/pdf/Cluster_Logical_Volume_Manager.pdf
 
-
 * Layer 0: Storage Device
 * Layer 1: Physical Volume
 * Layer 2: Volume group
 * Layer 3: Logical volume
 
-
 Basic concept: create physical volumes, group volume group of physical volumes, create logical volumes of volume group.
-
 
 Create volume groups for each hard drive device:
 * `pvcreate /dev/sda1 /dev/sdb1`
@@ -52,10 +49,6 @@ Remove unused physical volumes from volume group
 * `vgreduce NameOfVolumeGroup /dev/sda1 /dev/sdb1`
 
 ## Real tasks
-
-
-***
-
 
 ### New logical volume after system installation
 
