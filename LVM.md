@@ -1,3 +1,7 @@
+## Basics
+
+***
+
 https://www.centos.org/docs/5/pdf/Cluster_Logical_Volume_Manager.pdf
 
 
@@ -49,7 +53,13 @@ Move data:
 Remove unused physical volumes from volume group
 * `vgreduce NameOfVolumeGroup /dev/sda1 /dev/sdb1`
 
-New logical volume after system installation:
+## Real tasks
+
+
+***
+
+
+### New logical volume after system installation
 
 * Analyze your current filesystem information, commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
 
