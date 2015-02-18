@@ -55,7 +55,7 @@ This are
 
 ### New logical volume (shrink existing volume)
 
-* Analyze your current filesystem information, useful commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`
+* Analyze your current filesystem information, useful commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`, `vgs`
 
 * `vgdisplay | grep "Free  PE"` will display if you have any free physical extends left. If the result is 0 / 0 - you have to shrink existing logical volume to add some same to volume group and then create a new logical volume. 0 PE (Physical Extend) equals to 4.00 MiB (default value)
 
