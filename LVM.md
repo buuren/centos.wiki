@@ -50,8 +50,14 @@ Remove unused physical volumes from volume group
 
 ## Real tasks after system installation
 
-This are 
+Commands:
 
+| Command  | LVM  | Physical Volume | Volume Group | Logical Volume |
+| --------------- |:------------:| ---------:|:-----------------------:| --------- |
+| Standard        | /boot        | 200       | Boot partition          | |
+| Standard        | Type: "Swap" | 2048      | Swap                    | |
+| Standard        | /home        | 8192      | Partition for home dirs | |
+| Standard        | /            | 81920     | Main partition          | |
 
 ### New logical volume (shrink existing volume)
 
