@@ -50,18 +50,9 @@ Remove unused physical volumes from volume group
 
 ## Real tasks after system installation
 
-Commands:
-
-| Command  | LVM  | Physical Volume | Volume Group | Logical Volume |
-| --------------- |:------------:| ---------:|:-----------------------:| --------- |
-| Standard        | /boot        | 200       | Boot partition          | |
-| Standard        | Type: "Swap" | 2048      | Swap                    | |
-| Standard        | /home        | 8192      | Partition for home dirs | |
-| Standard        | /            | 81920     | Main partition          | |
-
 ### New logical volume (shrink existing volume)
 
-* Analyze your current filesystem information, useful commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`, `vgs`
+* Analyze your current filesystem information, useful commands `df -kh`, `fdisk -l`, `pvdisplay`, `vgdisplay`, `lvdisplay`, `pvs / vgs / lvs`
 
 * `vgdisplay | grep "Free  PE"` will display if you have any free physical extends left. If the result is 0 / 0 - you have to shrink existing logical volume to add some same to volume group and then create a new logical volume. 0 PE (Physical Extend) equals to 4.00 MiB (default value)
 
