@@ -88,8 +88,9 @@ To restore saved configuration:
 
 ### Erase all current rules (blank list, everything is allowed)
 
-* `iptables -F`
-* `iptables -X`
+* `iptables -F` #Flush aka delete all rules in all chains
+* `iptables -X` #Delete all chains
+* `iptables -Z` #reset counters
 
 ### Basic configuration:
 
