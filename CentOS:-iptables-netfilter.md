@@ -105,10 +105,10 @@ To restore saved configuration:
 * `iptables -A INPUT -i lo -j ACCEPT`
 * `iptables -A OUTPUT -o lo -j ACCEPT`
 
-3) Strict SSH: allow incoming SSH traffic only from specific IP: 
+3) SSH
 
-* `iptables -A INPUT -p tcp -s $YOUR_IP -d $SERVER_IP --sport 513:65535 --dport 22 -m state --state NEW,ESTABLISHED -j ACCEPT`
-* `iptables -A OUTPUT -p tcp -s $SERVER_IP -d $YOUR_IP --sport 22 --dport 513:65535 -m state --state ESTABLISHED -j ACCEPT`
+* `iptables -A INPUT -p tcp --dport 22 -m state --state NEW,ESTABLISHED -j ACCEPT`
+* `iptables -A OUTPUT -p tcp --sport 22 -m state --state ESTABLISHED -j ACCEPT`
 
 4) drop all incoming packets with tcp-flag NONE
 
