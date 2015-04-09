@@ -90,7 +90,11 @@ todo
 
 yum install policycoreutils setroubleshoot
 
+vi /etc/selinux/config
 
+SELINUX=permissive
+
+SELINUXTYPE=targeted
 
 ### Sources:
 
