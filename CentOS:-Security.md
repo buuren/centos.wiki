@@ -86,6 +86,12 @@ todo
 ### Updating Software
 
 
+### SELinux
+
+yum install policycoreutils setroubleshoot
+
+
+
 ### Sources:
 
 * https://www.nsa.gov/ia/_files/os/redhat/NSA_RHEL_5_GUIDE_v4.2.pdf
