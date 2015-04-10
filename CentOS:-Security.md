@@ -120,6 +120,11 @@ Connection -> SSH -> Auth -> Browse the private key which was saved to PC
 
 Open
 
+If OK - disable password login
+
+`vim /etc/ssh/sshd_config`
+
+> PasswordAuthentication no
 
 ### Updating Software
 
