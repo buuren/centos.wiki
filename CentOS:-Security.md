@@ -112,6 +112,15 @@ Uncomment: AuthorizedKeysFile      %h/.ssh/authorized_keys
 
 `sudo service sshd restart`
 
+Now setup putty to use the key:
+
+Connection -> Data -> auto-login username
+
+Connection -> SSH -> Auth -> Browse the private key which was saved to PC
+
+Open
+
+
 ### Updating Software
 
 
