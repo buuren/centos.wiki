@@ -98,19 +98,19 @@ Ssh to server as user.
 
 `mkdir .ssh`
 
-`chmod 700 ~/.ssh`
-
-`chmod 600 ~/.ssh/authorized_keys`
-
 `vim .ssh/authorized_keys`
 
 Paste the public key
 
-`vim /etc/ssh/sshd_config`
+`chmod 700 ~/.ssh`
+
+`chmod 600 ~/.ssh/authorized_keys`
+
+`sudo vim /etc/ssh/sshd_config`
 
 Uncomment: AuthorizedKeysFile      %h/.ssh/authorized_keys
 
-service sshd restart
+`sudo service sshd restart`
 
 ### Updating Software
 
