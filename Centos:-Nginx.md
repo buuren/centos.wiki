@@ -38,3 +38,9 @@ chmod 755 /etc/init.d/nginx -v
 chkconfig nginx on
 
 /etc/init.d/nginx start
+
+### some more...
+
+https://github.com/buuren/centos/blob/master/nginx/sysctl.conf
+
+`yum -y install selinux-policy-targeted selinux-policy-devel`
