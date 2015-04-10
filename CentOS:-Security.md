@@ -126,6 +126,17 @@ If OK - disable password login
 
 > PasswordAuthentication no
 
+`service sshd restart`
+
+Now it is only possible to login to server if you specify private key.
+
+#### Other config changes to increase SSH security
+
+Change port `Port 522`
+
+
+
+
 ### Updating Software
 
 
@@ -135,9 +146,13 @@ yum install policycoreutils setroubleshoot
 
 vi /etc/selinux/config
 
-SELINUX=permissive
+SELINUX=enforcing
 
 SELINUXTYPE=targeted
+
+reboot
+
+
 
 ### Sources:
 
