@@ -150,6 +150,8 @@ SELINUX=enforcing
 
 SELINUXTYPE=targeted
 
+semanage port -a -t ssh_port_t -p tcp 1234
+
 reboot
 
 
