@@ -81,7 +81,36 @@ Useful commands:
 
 ### SSHD
 
-todo
+
+#### Setup private/public key-pair for password-less login:
+
+Download: putty and puttygen
+
+run puttygen, click Generate. Move your mouse over the blank area...
+
+Optionally: you can also enter passphrase
+
+Click "Save private key" somewhere on your PC (remember the location)
+
+Copy the ssh-rsa (Public key)
+
+Ssh to server as user. 
+
+`mkdir .ssh`
+
+`chmod 700 ~/.ssh`
+
+`chmod 600 ~/.ssh/authorized_keys`
+
+`vim .ssh/authorized_keys`
+
+Paste the public key
+
+`vim /etc/ssh/sshd_config`
+
+Uncomment: AuthorizedKeysFile      %h/.ssh/authorized_keys
+
+service sshd restart
 
 ### Updating Software
 
