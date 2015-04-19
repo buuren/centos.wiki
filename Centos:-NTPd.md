@@ -17,3 +17,10 @@
 `server 2001:DB8::1`
 
 `server time.example.net`
+
+Change time zone:
+
+`rm /etc/localtime`
+
+`ln -s /usr/share/zoneinfo/Europe/Tallinn /etc/localtime`
+
