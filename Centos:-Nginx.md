@@ -46,6 +46,10 @@ https://github.com/buuren/centos/blob/master/nginx/sysctl.conf
 `yum -y install selinux-policy-targeted selinux-policy-devel`
 
 
+## Securing Nginx (web front end)
+
+
+
 ### SELinux
 
 
