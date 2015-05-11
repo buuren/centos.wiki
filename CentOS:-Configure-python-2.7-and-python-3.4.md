@@ -69,3 +69,10 @@ Install:
 python3.4 get-pip.py --no-index --find-links=.
 
 python2.7 get-pip.py --no-index --find-links=.
+
+Install Virtualenvwrapper:
+
+1) Download virtualenvwrapper wheel file (whl)
+2) Download dependencies (tar.gz) for stevedore, pbr, virtualenv-clone, argparse, six, pip (from https://pypi.python.org/pypi)
+3) Install via pip2.7 install package.tar.g.z
+4) Install all dependencies, then virtualenvwrapper whl
