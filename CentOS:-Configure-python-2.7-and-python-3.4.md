@@ -54,3 +54,18 @@ Test with:
 Install virtual environment:
 
 `pip2.7 install virtualenv`
+
+
+### Installing packages locally (offline)
+
+Download https://bootstrap.pypa.io/get-pip.py
+
+Download pip and setuptools (whl files) and place to some folder /root/pip
+
+cd /root/pip
+
+Install: 
+
+python3.4 get-pip.py --no-index --find-links=.
+
+python2.7 get-pip.py --no-index --find-links=.
