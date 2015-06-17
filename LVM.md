@@ -73,3 +73,23 @@ Remove unused physical volumes from volume group
 > lsof      31890      root  cwd       DIR      253,4     4096          2 /tmp
 
 * Nothing is really holding the /tmp partition, so it can be unmounted
+
+df -h 
+
+umount /tmp
+
+e2fsck -f /dev/vg_support/tmp_vol
+
+resize2fs -p /dev/vg_support/tmp_vol 100G
+
+lvreduce -L 100G dev/vg_support/tmp_vol
+
+mount /tmp
+
+control: df -h
+
+lvreduce -L-2G /dev/vg_support/LogVol08
+
+lvextend -L+2G /dev/vg_support/usr_vol
+
+resize2fs /dev/vg_support/usr_vol 4g
